@@ -1,0 +1,16 @@
+# Testing
+pytest>=7,<9
+allure-pytest>=2.13.0
+
+# Browser automation
+selenium>=4.10,<5
+
+# Env file loader
+python-dotenv>=1.0,<2
+
+# TLS certificates
+certifi>=2024.0.0
+
+# Audio processing
+gtts>=2.5.0
+pydub>=0.25.0

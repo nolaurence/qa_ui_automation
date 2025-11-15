@@ -1,0 +1,20 @@
+What are the key differences between HTML5 and previous versions of HTML?
+Can you explain the difference between inline, inline-block, and block elements in CSS?
+How does the CSS box model work?
+What are the differences between relative, absolute, fixed, and sticky positioning in CSS?
+How do you improve the performance of a web application?
+Can you explain the difference between synchronous and asynchronous JavaScript?
+What are JavaScript closures, and how do they work?
+How does event delegation work in JavaScript?
+Can you explain the difference between var, let, and const?
+What is the difference between == and === in JavaScript?
+How do you manage application state in a large frontend application?
+What are the advantages and disadvantages of using a frontend framework like React, Vue, or Angular?
+How does the virtual DOM work in React?
+Can you explain the difference between client-side rendering (CSR) and server-side rendering (SSR)?
+What are web components, and how do they differ from traditional components in frameworks?
+How do you ensure cross-browser compatibility in a frontend project?
+What are some best practices for accessibility (a11y) in frontend development?
+How does responsive design work, and what are common approaches?
+What is CORS, and how do you handle it in a frontend application?
+Can you explain how cookies, localStorage, and sessionStorage differ?

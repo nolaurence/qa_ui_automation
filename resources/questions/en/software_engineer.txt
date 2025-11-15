@@ -1,0 +1,20 @@
+What is the difference between processes and threads?
+How does a hash table work, and what are its average and worst-case time complexities?
+Can you explain the concept of deadlock and how to prevent it?
+What are the main principles of object-oriented programming?
+Explain the difference between stack memory and heap memory.
+How does garbage collection work in modern programming languages?
+What is the difference between REST and GraphQL APIs?
+Can you explain the CAP theorem in distributed systems?
+What are the differences between SQL and NoSQL databases?
+How would you design a URL shortener like bit.ly?
+Explain the difference between synchronous and asynchronous programming.
+What are race conditions, and how can you prevent them?
+How do you approach debugging a program that crashes intermittently?
+Can you explain Big-O notation and why it matters in algorithm design?
+What’s the difference between a depth-first search and a breadth-first search?
+How would you handle scalability issues in a high-traffic web application?
+What is the difference between continuous integration, continuous delivery, and continuous deployment?
+How does HTTPS work, and what role do SSL/TLS certificates play?
+Can you explain the difference between unit testing, integration testing, and end-to-end testing?
+What is a design pattern you have used in your projects, and why did you choose it?

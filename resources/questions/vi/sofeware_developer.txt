@@ -1,0 +1,20 @@
+Sự khác biệt giữa ngôn ngữ biên dịch và ngôn ngữ thông dịch là gì?
+Bạn có thể giải thích sự khác nhau giữa lớp trừu tượng (abstract class) và giao diện (interface) không?
+Hệ thống quản lý phiên bản (ví dụ: Git) hoạt động như thế nào, và những chiến lược nhánh phổ biến là gì?
+Sự khác biệt giữa sao chép nông (shallow copy) và sao chép sâu (deep copy) là gì?
+Hãy giải thích API là gì và đưa ra một ví dụ về cách bạn đã sử dụng nó.
+Lợi ích của việc sử dụng mẫu thiết kế (design patterns) trong phát triển phần mềm là gì?
+Bạn có thể giải thích các nguyên tắc SOLID trong kỹ thuật phần mềm không?
+Sự khác biệt giữa xử lý lỗi bằng ngoại lệ (exceptions) và bằng mã trả về (return codes) là gì?
+Cơ chế tiêm phụ thuộc (dependency injection) hoạt động như thế nào và tại sao nó hữu ích?
+Bạn có thể giải thích race condition là gì và cách bạn sẽ ngăn chặn nó không?
+Những đánh đổi giữa việc sử dụng mảng (array) và danh sách liên kết (linked list) là gì?
+Bạn làm thế nào để đảm bảo khả năng đọc và bảo trì mã trong một dự án lớn?
+Bạn có thể giải thích sự khác biệt giữa giao tiếp đồng bộ (synchronous) và bất đồng bộ (asynchronous) không?
+Những cạm bẫy phổ biến của lập trình đa luồng (multithreading) là gì, và bạn giải quyết chúng như thế nào?
+Bạn sẽ tối ưu một truy vấn SQL chậm như thế nào?
+Bạn có thể giải thích sự khác biệt giữa kiểm thử đơn vị (unit tests) và kiểm thử tích hợp (integration tests) không?
+Mục đích của việc xem xét mã nguồn (code review) là gì, và bạn tiếp cận nó như thế nào?
+Bộ nhớ đệm (caching) cải thiện hiệu năng như thế nào, và những đánh đổi là gì?
+Bạn có thể giải thích sự khác biệt giữa xác thực (authentication) và phân quyền (authorization) không?
+Bạn xử lý những tình huống mà yêu cầu dự án thay đổi thường xuyên như thế nào?
